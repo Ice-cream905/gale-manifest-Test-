@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="myfork" fetch="https://github.com/Ice-cream905" />
+  <remote name="gale" fetch="https://github.com/xiaomi-gale" />
+
+  <!-- Device tree: your fork -->
+  <project path="device/xiaomi/gale"
+           name="android_device_xiaomi_gale"
+           remote="myfork" revision="mistos-17" />
+
+  <!-- Vendor blobs -->
+  <project path="vendor/xiaomi/gale"
+           name="proprietary_vendor_xiaomi_gale"
+           remote="gale" revision="lineage-24.0" />
+
+  <!-- Prebuilt kernels -->
+  <project path="device/xiaomi/gale-kernels"
+           name="android_device_xiaomi_gale-kernels"
+           remote="gale" revision="lineage-24.0" />
+</manifest>
